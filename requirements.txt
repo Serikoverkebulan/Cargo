@@ -1,0 +1,15 @@
+asgiref
+Django
+djangorestframework
+drf-yasg
+inflection
+packaging
+pillow
+pytz
+PyYAML
+sqlparse
+uritemplate
+django-import-export
+rest_framework_simplejwt
+djoser
+django-jazzmin
